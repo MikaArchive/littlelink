@@ -134,6 +134,7 @@ h1 {
 	height:1.25rem;
 	margin-right:0.5rem;
 	flex-shrink:0;
+	object-fit: contain;
 }
 
 /* Social icons */
@@ -254,6 +255,8 @@ h1 {
 .membership-btn .icon {
   margin-right: 0;
   flex-shrink: 0;
+  max-width: 1.5rem;
+  max-height: 1.5rem;
 }
 
 .membership-btn span {
@@ -262,17 +265,6 @@ h1 {
   right: 0;
   text-align: center;
   pointer-events: none;
-}
-
-/* Force Patreon icon to be white and visible */
-.button-patreon .icon {
-  filter: brightness(0) invert(1) !important;
-  width: 1.4rem !important;
-  height: 1.4rem !important;
-  min-width: 1.4rem !important;
-  min-height: 1.4rem !important;
-  opacity: 1 !important;
-  display: block !important;
 }
 
 .button:hover, button:hover { color: var(--button-text); }
