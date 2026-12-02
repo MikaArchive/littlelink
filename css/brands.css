@@ -6,7 +6,7 @@
 */
 
 /* Brand Button Base Styles
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
+–––––––––––––––––––––––––––––––––––––––––– */
 /* Only include brand-specific button styling here */
 .button,button {
   color:var(--button-text,#000000);
@@ -16,20 +16,20 @@
 }
 
 /* Global Button Hover Effect
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
+–––––––––––––––––––––––––––––––––––––––––– */
 .button:hover,button:hover {
 	filter:brightness(90%);
 	transform:translateY(-1px);
 }
 
 /* Button Icons
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
+–––––––––––––––––––––––––––––––––––––––––– */
 .icon {
 	filter:var(--icon-filter,none);
 }
 
 /* Brand-Specific Styles
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
+–––––––––––––––––––––––––––––––––––––––––– */
 
 /* Default */
 .button.button-default {
@@ -658,4 +658,10 @@
   --button-text: #000000;
   --button-background: #ffffff;
   --button-border: 1px solid #dddddd;
+}
+
+/* Fansky */
+.button-fansky {
+  --button-text: #ffffff;
+  --button-background: #FF7F00;
 }
