@@ -235,22 +235,21 @@ h1 {
   transform: rotate(180deg);
 }
 
-/* Smooth slide-down animation */
+/* Smooth slide-down with max-height */
 .membership-links {
-  display: grid;
-  grid-template-rows: 0fr;
-  transition: grid-template-rows 0.9s cubic-bezier(0.4, 0, 0.2, 1), margin-top 0.9s cubic-bezier(0.4, 0, 0.2, 1);
-  margin-top: 0;
+  max-height: 0;
   overflow: hidden;
+  margin-top: 0;
+  opacity: 0;
+  transition: max-height 1.1s cubic-bezier(0.4, 0, 0.2, 1), 
+              margin-top 1.1s cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 0.8s ease;
 }
 
 .membership-dropdown[open] .membership-links {
-  grid-template-rows: 1fr;
+  max-height: 500px;
   margin-top: 0.75rem;
-}
-
-.membership-links > * {
-  overflow: hidden;
+  opacity: 1;
 }
 
 .membership-links .membership-btn {
