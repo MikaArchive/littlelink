@@ -663,5 +663,5 @@
 /* Fansky */
 .button-fansky {
   --button-text: #ffffff;
-  --button-background: #FF7F00;
+  background-image: linear-gradient(90deg, #FF7F00, #4A90E2);
 }
