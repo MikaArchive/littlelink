@@ -219,6 +219,8 @@ h1 {
   list-style: none;
   box-sizing: border-box;
   border: none;
+  position: relative;
+  z-index: 2;
 }
 
 .membership-dropdown summary::-webkit-details-marker { display: none; }
@@ -226,18 +228,37 @@ h1 {
 .membership-dropdown summary::after {
   content: "\25BC";
   font-size: 0.75rem;
-  transition: transform 0.2s ease;
+  transition: transform 0.3s ease;
 }
 
 .membership-dropdown[open] summary::after {
   transform: rotate(180deg);
 }
 
+/* Smooth slide-down animation */
 .membership-links {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.45s ease, margin-top 0.45s ease;
+  margin-top: 0;
+  overflow: hidden;
+}
+
+.membership-dropdown[open] .membership-links {
+  grid-template-rows: 1fr;
   margin-top: 0.75rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
+}
+
+.membership-links > * {
+  overflow: hidden;
+}
+
+.membership-links .membership-btn {
+  margin-bottom: 0.5rem;
+}
+
+.membership-links .membership-btn:last-child {
+  margin-bottom: 0;
 }
 
 .membership-btn {
